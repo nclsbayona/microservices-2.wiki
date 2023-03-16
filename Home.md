@@ -1,7 +1,7 @@
 # Parte 1
 
-![Watch the video](https://img.youtube.com/vi/9Jm9rDrlDeA/maxresdefault.jpg)
+[Watch the video](https://www.youtube.com/watch?v=9Jm9rDrlDeA)
 ***
 # Parte 2
 
-![Watch the video](https://img.youtube.com/vi/<VIDEO ID>/maxresdefault.jpg)
+![Watch the video](https://www.youtube.com/watch?v=<ID>)
